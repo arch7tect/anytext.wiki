@@ -2,6 +2,7 @@
 Simple but flexible text parsing library. 
 
 Combine [[AtomicParsers]] to create complex text parsers.
+Use [[Grammar]] string to describe input sequence grammar and define flat output structure.
 
 Simple use:
 ```java
