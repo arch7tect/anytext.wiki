@@ -12,7 +12,7 @@ Grammar is a string, containing representation of JSON object used to initialize
 | ---- | ----------- |
 | baseName | name of the base parser; it can be one of [[AtomicParsers]] or parser with **name** attribute |
 | name | name of the parser; root parsers wil be registered with Grammar under this name so it can be used as base parser |
-| args | JSON object for parser initialization |
+| args | JSON object for parser initialization; contains specific parser attributes? described in [[AtomicParsers]], but can contains common parser args, described below |
 
 ###Common parser args attributes
 | name | description |
