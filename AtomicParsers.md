@@ -11,5 +11,5 @@
 | first |  |  |
 | last |  |  |
 | not |  |  |
-| repeat | match if the **parser** repeatedly (from **min** to **max** times) matches sequentionally non-overlapped subsequencies of input sequence  | **min** - min length (default: 1);<br/> **max** - max length (default: 1, if == -1 - no limit)<br/> **parser** - embedded parser |
+| repeat | match if the **parser** repeatedly (from **min** to **max** times) matches sequentionally non-overlapped subsequencies of input sequence  | **min** - min length (default: 1);<br/> **max** - max length (default: -1, if == -1 - no limit)<br/> **parser** - embedded parser<br/> **greedy** - if true, return only last (longest) match (default: false) |
 
