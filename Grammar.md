@@ -1,4 +1,4 @@
-Grammar file is a string, containing representation of JSON object used to initialize Grammar object.
+Grammar is a string, containing representation of JSON object used to initialize Grammar object.
 
 ###Grammar object attributes
 | name | description |
@@ -13,6 +13,11 @@ Grammar file is a string, containing representation of JSON object used to initi
 | baseName | name of the base parser; it can be one of [[AtomicParsers]] or parser with **name** attribute |
 | name | name of the parser; root parsers wil be registered with Grammar under this name so it can be used as base parser |
 | args | JSON object for parser initialization |
+
+###Common parser args attributes
+| name | description |
+| ---- | ----------- |
+| check | EL expression for additional check of the match; if defined, matched sequence must satisfy this expression |
 
 
 
