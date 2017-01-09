@@ -7,7 +7,7 @@
 | eos | match empty sequence (or end of string) |  |
 | or | match if any of **parsers** matches start subsequence of the input sequence | **reduced** - match only first time, ignore other matches |
 | and | match if all **parsers** matches the same start subsequence of the input sequence | **parsers** - list of the embedded parsers |
-| option | match if **parser** matches or match empty subsequencies of input sequence | **parser** - embedded parser |
+| option | match if **parser** matches or match empty subsequence of input sequence | **parser** - embedded parser |
 | first |  |  |
 | last |  |  |
 | not |  |  |
